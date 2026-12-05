@@ -10,6 +10,7 @@ I build intelligent, full-stack AI applications — combining machine learning, 
 
 <br/>
 
+<a href="https://bahawal-khan.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Live-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 <a href="https://github.com/bahawal-khan"><img src="https://img.shields.io/badge/GitHub-bahawal--khan-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/bahawal-khan"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://www.kaggle.com/bahawalk"><img src="https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/></a>
@@ -102,6 +103,8 @@ Good AI products need more than a good model — they need to be **fast, scalabl
 
 ## 🚀 Featured Projects
 
+See all of them, with details and a live AI assistant, on my portfolio: **[bahawal-khan.vercel.app](https://bahawal-khan.vercel.app)**
+
 ### 🎧 Customer Support AI
 Intent, sentiment & priority detection with a fine-tuned DistilBERT model, plus a RAG pipeline for grounded responses.
 **Macro F1: 0.9982**
@@ -137,6 +140,18 @@ A multimodal agentic AI application built with LangGraph & LangChain — feature
 An automated evaluation framework for RAG systems — test individual components (retrieval, generation) as well as the complete application end to end, instead of only judging the final answer.
 <br/>
 `RAG` `LLM Evaluation` `Automation` `Python`
+<br/>
+🔗 [Code on GitHub](https://github.com/bahawal-khan/document-rag-evaluator)
+
+---
+
+### 🏦 BankPulse
+Predicts which bank customers are likely to subscribe to a term deposit, using the UCI Bank Marketing dataset (45,211 records) with class-imbalance handling and SHAP explanations in a web app.
+**ROC-AUC: 0.81**
+<br/>
+`Python` `Scikit-learn` `XGBoost` `SHAP`
+<br/>
+🔗 [Code on GitHub](https://github.com/bahawal-khan/bankpulse-ml-project)
 
 <br/>
 
@@ -172,6 +187,7 @@ I'm here to help. Email me anytime and I'll be happy to point you in the right d
 <br/>
 
 
+<a href="https://bahawal-khan.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Bahawal_Khan-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/bahawal-khan"><img src="https://img.shields.io/badge/LinkedIn-Bahawal_Khan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://www.kaggle.com/bahawalk"><img src="https://img.shields.io/badge/Kaggle-Bahawal_Khan-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/></a>
 <a href="mailto:khanbahawal2004@gmail.com"><img src="https://img.shields.io/badge/Email-Ask_Me_Anything-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
