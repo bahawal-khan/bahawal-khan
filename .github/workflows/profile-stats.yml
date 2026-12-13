@@ -1,6 +1,6 @@
 name: Profile Stats
 
-# Refreshes the snake, streak and language cards every hour.
+# Refreshes the snake, streak, typing banner and charts every hour.
 # You can also run it instantly: Actions tab -> Profile Stats -> Run workflow.
 on:
   schedule:
@@ -67,6 +67,13 @@ jobs:
       # 3) Green heatmap + streak card -> profile-stats/
       - name: Heatmap and streak
         run: python3 .github/scripts/generate_stats.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      # 4) Typing banner/footer (Times New Roman) + animated charts -> profile-stats/
+      - name: Typing banner and charts
+        run: python3 .github/scripts/profile_charts.py
         env:
           GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
