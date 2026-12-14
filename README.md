@@ -148,7 +148,7 @@ Predicts which bank customers are likely to subscribe to a term deposit, using t
 <br/>
 `Python` `Scikit-learn` `XGBoost` `SHAP`
 <br/>
-🔗 [Code on GitHub](https://github.com/bahawal-khan/bankpulse-ml-project)
+
 
 <br/>
 
