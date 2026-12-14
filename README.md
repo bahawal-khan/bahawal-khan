@@ -139,7 +139,6 @@ An automated evaluation framework for RAG systems — test individual components
 <br/>
 `RAG` `LLM Evaluation` `Automation` `Python`
 <br/>
-🔗 [Code on GitHub](https://github.com/bahawal-khan/document-rag-evaluator)
 
 ---
 
