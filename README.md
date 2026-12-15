@@ -18,7 +18,7 @@ I build intelligent, full-stack AI applications — combining machine learning, 
 
 <br/>
 
-## 🧰 Tech Stack
+## 🧰 Tech Stac
 
 <div align="center">
 <img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn,fastapi,react,nextjs,postgresql,supabase,docker,git,github,linux,js,html,css,vscode&perline=8" />
