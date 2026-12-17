@@ -43,7 +43,7 @@ I build intelligent, full-stack AI applications — combining machine learning, 
 
 <br/>
 
-## 🌐 Web Developmen
+## 🌐 Web Development
 
 I also build the web layer that turns AI models into real, usable products.
 
