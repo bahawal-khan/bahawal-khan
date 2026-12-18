@@ -187,7 +187,6 @@ Predicts which bank customers are likely to subscribe to a term deposit, using t
 <a href="mailto:khanbahawal2004@gmail.com"><img src="https://img.shields.io/badge/Email-Ask_Me_Anything-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 <br/><br/>
-
 ### 💡 *"Turning ideas into intelligent, real-world AI systems."*
 
 </div>
