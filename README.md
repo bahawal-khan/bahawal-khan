@@ -182,7 +182,6 @@ Predicts which bank customers are likely to subscribe to a term deposit, using t
 
 <a href="https://bahawal-khan.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Bahawal_Khan-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/bahawal-khan"><img src="https://img.shields.io/badge/LinkedIn-Bahawal_Khan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://www.kaggle.com/bahawalk"><img src="https://img.shields.io/badge/Kaggle-Bahawal_Khan-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/></a>
 <a href="mailto:khanbahawal2004@gmail.com"><img src="https://img.shields.io/badge/Email-Ask_Me_Anything-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 <br/><br/>
