@@ -4,7 +4,7 @@
 
 <br/>
 
-I build intelligent, full-stack AI applications — combining machine learning, LLMs, retrieval systems, and agentic workflows into real, usable product.
+I build intelligent, full-stack AI applications — combining machine learning, LLMs, retrieval systems, and agentic workflows into real, usable products.
 
 <br/>
 
